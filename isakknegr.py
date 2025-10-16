@@ -20,3 +20,5 @@ invoice = FrozenInvoice(500, 3)
 print("Баға:", invoice.price)
 print("Саны:", invoice.quantity)
 print("Жалпы сомасы:", invoice.total)
+print ("Баға өзгертуге тырысудамыз...")
+invoice.price = 600  # Бұл қатеге әкеледі
